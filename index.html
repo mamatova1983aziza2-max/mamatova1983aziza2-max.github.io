@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>yt-video — educational video publishing tool</title>
-  <meta name="description" content="yt-video is a personal tool that produces English educational videos and uploads them to the owner's own YouTube channel.">
+  <title>yt-video (Aziz Pro) — educational video creation and publishing tool</title>
+  <meta name="description" content="yt-video (Aziz Pro) is a desktop tool that creates English educational videos and Shorts and publishes them to the owner's own YouTube channels.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,30 +15,42 @@
   </header>
 
   <h1>yt-video</h1>
-  <p class="muted">An educational video publishing tool</p>
+  <p class="muted">Aziz Pro — an educational video creation and publishing tool</p>
 
   <p>
-    yt-video is a personal, non-commercial tool that helps its owner create
-    English-language educational videos and publish them on the owner's own
-    YouTube channel.
+    yt-video (user interface name: <strong>Aziz Pro</strong>) is a desktop tool that runs on its
+    owner's own computer. It helps the owner create original English-language educational
+    videos and YouTube Shorts and publish them on the owner's own YouTube channels.
+    It is not a public website: only the person running it on their computer can use it.
   </p>
 
   <h2>What it does</h2>
   <ul>
-    <li>Writes a narration script for a chosen topic.</li>
-    <li>Generates a voice-over and on-screen captions.</li>
-    <li>Combines the narration with licensed stock footage into a video.</li>
-    <li>Uploads the finished video to the owner's own YouTube channel using the
-        YouTube Data API, after the owner signs in with Google and grants permission.</li>
+    <li><strong>Create:</strong> writes a narration script for a chosen topic, generates a
+        voice-over, captions, original animations and original computer-generated music,
+        and renders the video.</li>
+    <li><strong>Publish:</strong> uploads the finished video, with its title, description and
+        tags, to a YouTube channel the owner connected (videos.insert).</li>
+    <li><strong>Channels:</strong> shows the connected channels' public statistics
+        (subscribers, views, video count) and their recent uploads with views, likes and
+        comment counts, so the owner can see how their videos perform.</li>
+    <li><strong>Research:</strong> searches public YouTube videos on a topic the owner plans to
+        cover and shows the most viewed ones (title, channel, views, duration, link to YouTube),
+        so the owner can make better original videos.</li>
+    <li><strong>Feedback:</strong> gives the owner written suggestions (title, hook, tags) for
+        their own videos.</li>
   </ul>
 
   <h2>Use of YouTube API Services</h2>
   <p>
-    yt-video uses YouTube API Services only to upload videos to the channel of the
-    signed-in user. It requests a single permission: uploading videos
-    (<code>youtube.upload</code>). It does not read, collect, or share any other
-    YouTube or Google account data.
+    yt-video uses YouTube API Services (YouTube Data API v3). After the owner signs in with
+    Google, it requests two permissions:
   </p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/youtube.upload</code> — to upload the owner's videos;</li>
+    <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — to read the owner's channel
+        statistics and recent uploads, and to search public videos.</li>
+  </ul>
   <p>
     By using yt-video you agree to be bound by the
     <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.

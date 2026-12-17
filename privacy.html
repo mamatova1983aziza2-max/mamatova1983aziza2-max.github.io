@@ -17,67 +17,96 @@
   <p class="muted">Last updated: December 17, 2026</p>
 
   <p>
-    This Privacy Policy explains how yt-video ("the app") handles information.
-    yt-video is a personal tool that uploads videos to the YouTube channel of the
-    person who signs in. It uses YouTube API Services.
+    This Privacy Policy explains how yt-video (user interface name: Aziz Pro, "the app")
+    accesses, uses, stores and shares information. The app is a desktop tool that runs on
+    its owner's own computer and works only with YouTube channels its owner connects.
   </p>
 
   <h2>YouTube API Services</h2>
   <p>
-    yt-video uses YouTube API Services. By using the app you agree to the
+    The app uses YouTube API Services. By using the app you agree to be bound by the
     <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
     Google's handling of your data is described in the
-    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+    (<a href="https://www.google.com/policies/privacy">www.google.com/policies/privacy</a>).
   </p>
 
-  <h2>Information we access</h2>
+  <h2>Information the app accesses</h2>
+  <p>When you connect a YouTube channel with Google sign-in, the app requests two permissions:</p>
+  <ul>
+    <li><strong>Upload videos</strong> (<code>youtube.upload</code>) — to publish videos you create with the app.</li>
+    <li><strong>View your YouTube account</strong> (<code>youtube.readonly</code>) — to read:
+      <ul>
+        <li>your channel's ID, title, handle, thumbnail and public statistics (subscribers, views, video count);</li>
+        <li>your recent uploads: title, thumbnail, duration, privacy status, publish date, view, like and comment counts;</li>
+        <li>public YouTube search results for topics you enter: public video titles, descriptions, tags,
+            thumbnails, durations, view/like/comment counts, and the public subscriber count of those channels.</li>
+      </ul>
+    </li>
+  </ul>
   <p>
-    When you sign in with Google, the app asks for one permission:
-    <strong>upload videos to your YouTube channel</strong>
-    (<code>https://www.googleapis.com/auth/youtube.upload</code>).
-    The app does not request access to your email, contacts, viewing history,
-    channel analytics, comments, or any other account data.
+    The app does not access your email address, contacts, watch history, comments' text,
+    private messages, payments, or any other Google account data, and it never asks for or
+    stores your password.
   </p>
 
-  <h2>How we use it</h2>
-  <p>
-    The permission is used only to upload videos that you create with the app,
-    together with their title, description and tags, to your own channel.
-  </p>
+  <h2>How the information is used</h2>
+  <ul>
+    <li>To upload your videos with their title, description and tags to the channel you choose.</li>
+    <li>To show you, inside the app, your channels' statistics and how your recent videos perform.</li>
+    <li>To show you the most viewed public videos on a topic you are researching, with links to them on YouTube.</li>
+    <li>To give you written suggestions (better titles, opening lines, tags) for your own videos.</li>
+  </ul>
+  <p>Information is used only to provide these features to you. It is not used for advertising,
+     it is not sold, and it is not used to build profiles of YouTube users.</p>
 
-  <h2>Storage</h2>
+  <h2>Sharing with third parties</h2>
   <p>
-    The authorization token issued by Google is stored only on the computer where
-    the app runs. It is not sent to any server other than Google's, and it is not
-    shared with, sold to, or disclosed to any third party.
+    To write scripts and suggestions, the app sends text to the <strong>OpenAI API</strong>
+    (<a href="https://openai.com/policies/privacy-policy">OpenAI Privacy Policy</a>):
+    the topic you enter, your video's script, title, description and tags, and — when you use the
+    research or feedback features — the titles, tags, durations and view counts of the public videos
+    being compared. No Google sign-in tokens, passwords or personal account data are sent.
+    Data sent through the OpenAI API is not used by OpenAI to train its models.
+    The app also sends narration text to OpenAI to generate the voice-over.
   </p>
+  <p>Apart from Google/YouTube and OpenAI, no data is shared with anyone.</p>
+
+  <h2>Storage and retention</h2>
+  <ul>
+    <li>Google authorization tokens, together with the connected channel's ID and title, are stored only
+        on the owner's computer, in local files of the app. Tokens are sent only to Google.</li>
+    <li>Your channel statistics are fetched live when you open the app; they are kept in memory for at most
+        5 minutes and are not written to disk.</li>
+    <li>Research results from public YouTube data are cached on the owner's computer for the same day only,
+        and are automatically deleted after at most 30 days.</li>
+    <li>The app has no servers of its own and no user database.</li>
+  </ul>
 
   <h2>Cookies and tracking</h2>
   <p>
-    The app does not use cookies, analytics, advertising identifiers, or any other
-    tracking technology. This website does not set cookies.
-  </p>
-
-  <h2>Data sharing</h2>
-  <p>
-    We do not share any user data with third parties. The only party that receives
-    data is Google/YouTube, as needed to upload your video.
+    The app does not use cookies, analytics, advertising identifiers or any other tracking technology,
+    and it does not place cookies or similar data on users' devices or browsers.
+    This website does not set cookies.
   </p>
 
   <h2>Revoking access and deleting data</h2>
-  <p>
-    You can revoke the app's access at any time on the
-    <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.
-    Deleting the app's token file from your computer removes all stored
-    authorization data. Videos you uploaded remain on your channel until you
-    delete them in YouTube Studio.
-  </p>
+  <ul>
+    <li>In the app, open <em>Akkauntlar</em> (Accounts) and press <em>Uzish</em> (Disconnect): the app revokes
+        its Google authorization and deletes the stored token for that channel.</li>
+    <li>You can also revoke access at any time on the
+        <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.</li>
+    <li>To delete all stored data, delete the app's folder from your computer, or email us and we will
+        delete any data we hold about you within 7 days (normally we hold none, because everything is
+        stored on your own computer).</li>
+    <li>Videos you uploaded remain on your channel until you delete them in YouTube Studio.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app is not directed to children under 13.</p>
 
   <h2>Changes</h2>
-  <p>
-    If this policy changes, the updated version will be posted on this page with a
-    new date.
-  </p>
+  <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:qalods2@gmail.com">qalods2@gmail.com</a></p>
